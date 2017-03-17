@@ -31,5 +31,6 @@
 |실치간 처리|Storm, Spark|
 |실치간 뷰|Redis, RDBMS|
 
+### 서비스에 맞게 spped layer 와 batch layer 를 잘 정의해서 적용 전략을 세우는 것
 
 * 참고 http://lambda-architecture.net/  http://bcho.tistory.com/m/984  http://knot.tistory.com/m/89
