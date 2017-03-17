@@ -11,5 +11,10 @@
 ### Lambda Architecture 솔루션 적용
 ![](http://cfile26.uf.tistory.com/image/242E9F3754AA96320436D8)
 
-![](http://cfile8.uf.tistory.com/image/2426B73754AA9632136EDD)
-
+|단계|솔루션|
+|---|---|
+|저장소|HDFS, Amazon S3|
+|배치처리|Map & Reduce|
+|배치뷰|HBase, Amazone RedShift|
+|실치간 처리|Storm, Spark|
+|실치간 뷰|Redis, RDBMS|
